@@ -1,29 +1,50 @@
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
+/* Basic page styling */
 body {
+    margin: 0;
     font-family: Arial, sans-serif;
 }
 
-header {
-    padding: 20px;
-    background-color: #222;
-    color: white;
-    text-align: center;
+/* Navigation links */
+nav a {
+    text-decoration: none;
+    font-size: 16px;
 }
 
-main {
-    padding: 50px;
-    text-align: center;
+nav a:hover {
+    color: #bfdbfe;
 }
 
-footer {
-    padding: 20px;
-    background-color: #222;
-    color: white;
-    text-align: center;
+/* Home section */
+#home {
+    background-color: #eff6ff;
+}
+
+/* Button hover */
+button:hover {
+    background-color: #1e40af;
+    cursor: pointer;
+}
+
+/* Skills cards */
+#skills .bg-white {
+    transition: transform 0.3s;
+}
+
+#skills .bg-white:hover {
+    transform: translateY(-5px);
+}
+
+/* Mobile responsive navigation */
+@media (max-width: 600px) {
+    nav .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav .space-x-4 {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
 }
